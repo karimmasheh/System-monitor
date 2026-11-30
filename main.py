@@ -5,6 +5,7 @@ root = tk.Tk()
 root.title("System monitor")
 root.geometry("500x300")
 root.configure(bg="#404b5c")
+root.iconbitmap("icon.ico")
 
 cpu_bar = ttk.Progressbar(
     root,
@@ -54,7 +55,7 @@ def update():
 
     label1.config(text = f"CPU usage: {cpu_u}%")
     label2.config(text = f"RAM usage: {ram_u}%")
-    label3.config(text = f"Disk C: usage: {disk_u}%")
+    label3.config(text = f"Disk C: used: {disk_u}%")
 
 update()
 root.mainloop()
